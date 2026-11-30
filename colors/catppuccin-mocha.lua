@@ -25,5 +25,8 @@ return {
     raised_background = "#313244",
     overlay_background = "#313244",
     strong_border = "#45475a",
+    chart_track = "#313244",
+    chart_fill = "#585b70",
+    chart_highlight = "#fab387",
   },
 }

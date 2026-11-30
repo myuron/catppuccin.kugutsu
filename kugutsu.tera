@@ -37,5 +37,8 @@ return {
     raised_background = "#{{ surface0.hex }}",
     overlay_background = "#{{ surface0.hex }}",
     strong_border = "#{{ surface1.hex }}",
+    chart_track = "#{{ surface0.hex }}",
+    chart_fill = "#{{ surface2.hex }}",
+    chart_highlight = "#{{ peach.hex }}",
   },
 }
