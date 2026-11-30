@@ -27,6 +27,6 @@ return {
     strong_border = "#494d64",
     chart_track = "#363a4f",
     chart_fill = "#5b6078",
-    chart_highlight = "#f5a97f",
+    chart_highlight = "#b7bdf8",
   },
 }

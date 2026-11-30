@@ -39,6 +39,6 @@ return {
     strong_border = "#{{ surface1.hex }}",
     chart_track = "#{{ surface0.hex }}",
     chart_fill = "#{{ surface2.hex }}",
-    chart_highlight = "#{{ peach.hex }}",
+    chart_highlight = "#{{ lavender.hex }}",
   },
 }
